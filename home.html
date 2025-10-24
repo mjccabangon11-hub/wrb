@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerannie's Snack Hub</title>
+  <link rel="stylesheet" href="web.css" />
+</head>
+<body>
+  <header>
+    <h1>🍔 Jerannie's Snack Hub</h1>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- HOME -->
+  <section id="home" class="hero fade-in">
+    <h2>Welcome to Jerannie’s Snack Hub!</h2>
+    <p>Delicious fries, creamy shakes, and cheesy pizzas — all made with love ❤️</p>
+    <a href="#menu" class="btn bounce">See Our Menu</a>
+  </section>
+
+  <hr>
+
+  <!-- MENU -->
+  <section id="menu" class="menu slide-up">
+    <h2>Our Menu</h2>
+
+    <!-- Fries -->
+    <div class="menu-category">
+      <h3>🍟 Fries</h3>
+      <div class="product">
+        <p>Cheesy Fries — ₱50</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="fries.jpg" alt="Cheesy Fries" width="300">
+        </div>
+      </div>
+    </div>
+
+    <!-- Shakes -->
+    <div class="menu-category">
+      <h3>🥤 Shakes</h3>
+
+      <div class="product">
+        <p>Cookies and Cream - ₱35</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="cookie.jpg" alt="Cookies and Cream" width="300">
+        </div>
+      </div>
+
+      <div class="product">
+        <p>Watermelon - ₱35</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="watermelon.jpg" alt="Watermelon Shake" width="300">
+        </div>
+      </div>
+
+      <div class="product">
+        <p>Strawberry - ₱35</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="strawberry.jpg" alt="Strawberry Shake" width="300">
+        </div>
+      </div>
+
+      <div class="product">
+        <p>Dragon Fruit - ₱35</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="dragon.jpg" alt="Dragon Fruit Shake" width="300">
+        </div>
+      </div>
+    </div>
+
+    <!-- Pizza -->
+    <div class="menu-category">
+      <h3>🍕 Pizza</h3>
+
+      <div class="product">
+        <p>Pepperoni</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="pepperoni.jpg" alt="Pepperoni Pizza" width="300">
+        </div>
+      </div>
+
+      <div class="product">
+        <p>Ham and Cheese</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="ham and cheese.jpg" alt="Ham and Cheese Pizza" width="300">
+        </div>
+      </div>
+
+      <div class="product">
+        <p>Overload</p>
+        <button class="show-btn">Show Image</button>
+        <div class="hidden-img">
+          <img src="overload.jpg" alt="Overload Pizza" width="300">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ABOUT -->
+  <section id="about" class="about fade-in">
+    <h2>About Us</h2>
+    <p>Jerannie's Snack Hub started with a love for food and smiles. We serve tasty fries,
+      shakes, and pizzas that make every bite a happy moment. ❤️</p>
+    <p>Our goal is to bring fast, affordable, and delicious snacks to everyone — made fresh daily!</p>
+  </section>
+
+  <hr>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact slide-up">
+    <h2>Contact Us</h2>
+    <p>📍 Location: North Caloocan, Philippines</p>
+    <p>📞09912791537</p>
+    <p>📧 Email: snackhub@gmail.com</p>
+    <p>🕒 Open Hours: 9:00 AM - 9:00 PM</p>
+  <a href="https://www.facebook.com/share/16Bjs2BJjG/" target="_blank" class="fb-link">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" alt="Facebook" class="fb-icon">
+    Owner
+  </a>
+  </section>
+  
+  <hr>
+
+  <!-- FEEDBACK -->
+  <section id="feedback" class="feedback fade-in">
+    <h2>💬 Feedback</h2>
+    <p>Strengths:
+
+- Visually appealing
+- Easy navigation
+- Informative content</p>
+    <p>Suggestions:
+Minor tweaks: font consistency and image quality.</p>
+    <p>Overall, it's a solid 7.5! With a few tweaks, it could be even better.</p>
+  </section>
+
+  <footer class="fade-in">
+    <p>© 2025 Mark James Cabangon | BSIT-21006</p>
+  </footer>
+
+  <!-- ✅ Toggle Script -->
+  <script>
+    const buttons = document.querySelectorAll('.show-btn');
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        const imgDiv = button.nextElementSibling;
+        imgDiv.style.display = imgDiv.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>
